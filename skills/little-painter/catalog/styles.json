@@ -1,0 +1,1601 @@
+{
+  "version": "2.2.0",
+  "name": "小画家人物画风合集",
+  "updated": "2026-12-03",
+  "style_count": 44,
+  "community_style_count": 42,
+  "styles": [
+    {
+      "id": "earnest-mouse-fanart",
+      "name": "初心者鼠绘同人",
+      "family": "粗糙鼠绘",
+      "aliases": [
+        "初心者鼠绘",
+        "认真但画不好的鼠绘",
+        "2008同人鼠绘",
+        "笨拙同人",
+        "鼠标手绘"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full"
+      ],
+      "prompt": "把指定角色画成早期网络同人站里认真完成的鼠绘作品：铅笔工具般的细硬轮廓带轻微阶梯和迟疑回笔，用少量实色像油漆桶一样铺开；发色、标志性发型、服装分区和配饰都努力画清楚。五官和肢体可以朴拙，动作与各部位连接仍要读得懂。阴影最多增加一层深色，不做柔光、喷枪和华丽高光。构图直接、留白充足，保留那种喜爱角色却经验不足的可爱认真劲。",
+      "avoid": [
+        "精修商业动漫线稿",
+        "粗糙感变成随机断肢或身份丢失",
+        "自动添加签名、角色名、软件界面"
+      ],
+      "source": {
+        "creator": "Linaqruf",
+        "url": "https://moescape.ai/posts/382f34c4-0378-4136-b52f-7d1dfb02d654",
+        "archive_url": "https://moescape.ai/posts/382f34c4-0378-4136-b52f-7d1dfb02d654",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "author-shared",
+        "original_post_read": true,
+        "license_note": "原作者公开作品页附生成提示和成图；未见单独开放许可。本卡为画法提炼与原创改写，保留作者链接，不收录原提示全文或原图。"
+      },
+      "adaptation_note": "一手案例为一位双马尾虚拟歌手，原页写有 GPT Image 2 v1，并展示生成数据和图像；不照搬平台展示的采样器、种子或参数。保留像素硬边、平涂和认真同人感，移除源中的签名、标题、选框、错拼标注及四指许可。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "clumsy-mspaint-scribble",
+      "name": "潦草画图板涂鸦",
+      "family": "粗糙鼠绘",
+      "aliases": [
+        "潦草鼠绘",
+        "MS Paint乱画",
+        "画图板涂鸦",
+        "丑萌鼠绘",
+        "乱画一点"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用鼠标在简易画图板里匆匆画出指定角色：轮廓抖动、转折生硬、局部反复勾两下，色块平而简陋，细节按记忆省略。整体略显笨拙可笑，允许大小关系有小偏差，但保留足以辨认角色的发型、主要配色和招牌物件。五官用短线和小块交代，背景留白，姿态轮廓要一眼能读懂。不要把它整理成规整贴纸；让涂线、笨拙平涂和偶尔的毛边共同构成有意的低完成度。",
+      "avoid": [
+        "自动修成精致可爱头像",
+        "均匀矢量曲线和细腻渐变",
+        "用重复器官代替笨拙画法"
+      ],
+      "source": {
+        "creator": "CHOI / @arrakis_ai",
+        "url": "https://x.com/arrakis_ai/status/2049689793118998717",
+        "archive_url": "https://youmind.com/prompts/gpt-image-2-ms-paint-prompt-17300",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "读到带原帖回链的提示词和示例镜像；原帖未独立读取，未核实作者单独授权。本卡自行改写画法，不整段搬运。"
+      },
+      "adaptation_note": "病毒鼠绘提示只收这一条代表，未把各账号转贴当新风格。与初心者同人卡相比，本卡更随意、更搞怪；删除原文放弃相似度的措辞，保留角色识别。未进行独立生图复测。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "stickfigure-paint-doodle",
+      "name": "火柴人画图板小剧场",
+      "family": "粗糙鼠绘",
+      "aliases": [
+        "火柴人",
+        "火柴人小剧场",
+        "极简鼠绘",
+        "画图板简笔画"
+      ],
+      "suitable": [
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "把人物压缩成手绘火柴人小剧场：圆脑袋、细线身体和四肢、点状眼睛、几笔表情，黑色粗细不齐的线条保留手抖感。用少量平涂色块交代发型、帽子、衣服或道具，让关键身份符号还看得出来。动作要夸张易读，先画清身体倾向和手脚接触，再放一两件必要道具。画面疏朗，像初学者随手画出的幽默示意图；不加立体阴影、复杂纹理或装饰边框。",
+      "avoid": [
+        "变成有完整体积的标准动漫人物",
+        "为了简化抹掉全部角色特征",
+        "自动加入标语、品牌和图标"
+      ],
+      "source": {
+        "creator": "PaintAppHex5671",
+        "url": "https://app.leonardo.ai/generation/image/extremely-simple-beginner-ms-paint-style-drawing-870fdcdd-cb7e-4366-94f6-8fb21ea1b453",
+        "archive_url": "https://app.leonardo.ai/generation/image/extremely-simple-beginner-ms-paint-style-drawing-870fdcdd-cb7e-4366-94f6-8fb21ea1b453",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "author-shared",
+        "original_post_read": true,
+        "license_note": "用户公开生成页附提示和成图；未见该提示单独开放许可。本卡改写视觉机制，不复制其商业标志、场景或原图。"
+      },
+      "adaptation_note": "原案例是拔河隐喻图，人物高度符号化；仅在用户明确说火柴人、简笔小剧场时选用。把它用于具体角色属于改编，不应宣称能保住全部服装细节。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "naive-crayon-color",
+      "name": "童趣蜡笔画",
+      "family": "粗糙手绘",
+      "aliases": [
+        "童趣蜡笔",
+        "儿童蜡笔画",
+        "明亮童趣蜡笔",
+        "彩色童画"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用儿童蜡笔画的方式重新描绘指定角色：轮廓化成朴素的大形，脸部表情直接，颜色明亮轻快；可见一笔一笔的蜡笔擦痕、颗粒和没有完全涂满的小空隙。保持角色最关键的轮廓和色彩标志，其余颜色可以活泼地概括。肢体、衣褶和道具只画必要几笔，完成度停在天真、温暖而略不整齐的状态。让可爱感来自简单表情与色块，不靠闪亮大眼睛和精致装饰。",
+      "avoid": [
+        "精密彩铅或平滑数字上色",
+        "自动加城堡、糖果、星星等无关物",
+        "强制改变角色全部标志性色彩"
+      ],
+      "source": {
+        "creator": "MD / @mdmadeit",
+        "url": "https://x.com/mdmadeit/status/2050013641861214518",
+        "archive_url": "https://youmind.com/prompts/crayon-style-illustration-prompt-17740",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "镜像标有作者、原帖和示例，并称可复制改写；未核实原作者独立许可或文字是否逐字原稿。本卡独立改写。"
+      },
+      "adaptation_note": "镜像描述十岁儿童般的蜡笔风，要求换成明亮配色；本卡只对非身份色开放改色，取消固定装饰。与初心者彩色草稿卡区别在于成形的蜡笔色块与温暖童画感，不强调底稿。未独立复测。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "beginner-anime-crayon-draft",
+      "name": "初心者彩色草稿",
+      "family": "粗糙手绘",
+      "aliases": [
+        "初心者画风",
+        "新手涂鸦",
+        "稚拙动漫草稿",
+        "保留底稿",
+        "画得生涩一点"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full"
+      ],
+      "prompt": "把指定角色画成刚学画的人完成的彩色动漫草稿。用生涩的蜡笔线先搭出大轮廓，保留浅色起形线、局部试画和没有收净的笔迹；五官、衣服和手脚只抓大概，细节有取舍，姿态简单直接。色彩用疏松短线填入，不把每个边缘填齐，阴影少而直白。角色的招牌发型、配饰和服装关系仍清楚，整体真诚、略拘谨、尚未熟练，避免突然出现特别精修的脸和头发。",
+      "avoid": [
+        "变成有设计感的专业儿童绘本",
+        "脸部精修而身体随便乱画",
+        "机械复制的涂鸦纹理覆盖全图"
+      ],
+      "source": {
+        "creator": "榊正宗 / @masamune_sakaki",
+        "url": "https://x.com/masamune_sakaki/status/2001934443402195411",
+        "archive_url": "https://youmind.com/prompts/prompt-to-generate-intentionally-bad-child-like-crayon-drawings-2567",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "镜像附提示、成图和作者回链；原X不可读，无法核实是否为逐字原稿，未见单独许可。本卡原创改写并署名来源。"
+      },
+      "adaptation_note": "实际读到镜像中保留底稿、简单站姿、粗蜡笔动漫彩色草稿的要求；移除固定居中站姿，把景别和动作交给用户。该卡可以很生涩，但不靠随机增加肢体模拟初学者。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "child-marker-action",
+      "name": "粗马克笔童画",
+      "family": "粗糙手绘",
+      "aliases": [
+        "粗马克笔",
+        "儿童水彩笔",
+        "童画动作图",
+        "粗线彩笔"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "把指定角色概括成粗马克笔童画：先用厚黑线画出最容易认出的外轮廓和动作方向，再用一两种主要亮色分开身体、服装与道具。填色留下短促笔痕、未涂满的白缝和少量线色错位，内部结构只保留必要连接。复杂材质改成色块与短线，表情直接，肢体方向清楚。按动作需要少量速度线，画面空处保持干净，让角色像认真画在白纸上的大号童趣符号。",
+      "avoid": [
+        "水彩晕染或细腻渐变",
+        "整齐封闭的矢量图标",
+        "密集装饰符号掩盖动作"
+      ],
+      "source": {
+        "creator": "小小东 / @xiaoxiaodong01",
+        "url": "https://x.com/xiaoxiaodong01/status/2061129010479018183",
+        "archive_url": "https://youmind.com/prompts/children-marker-drawing-style-transfer-23484",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "镜像含长提示、四张示例和原作者链接；原帖未独立读取，未核实作者单独许可。本卡只转写画法与角色使用规则。"
+      },
+      "adaptation_note": "区别于蜡笔：黑色粗轮廓承担结构，饱和彩笔大色块承担重量，线色错位可见。删除固定横幅和自动文字，速度线只用于确有运动的画面。镜像文本的原创/重构身份尚未确认。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "anime-oil-pastel",
+      "name": "油画棒动漫速写",
+      "family": "日系手绘",
+      "aliases": [
+        "油画棒动漫",
+        "蜡笔动漫",
+        "粗颗粒日系",
+        "油画棒人物"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用油画棒画指定角色的动漫速写。轮廓用粗涩的短笔触勾出，色块有颗粒堆积、断开的着色痕迹和局部揉开的过渡；把头发、衣服和身体概括成互相接续的大形。五官保持动漫式简练与鲜活表情，四肢按实际姿态展开，不因可爱而压缩成头像比例。明暗以几块柔和的冷暖色交代，边缘有轻重和留空。让纸上作画的触感来自人物笔触，背景内容依用户要求。",
+      "avoid": [
+        "光滑赛璐珞和塑料高光",
+        "密集细发丝取代大色块",
+        "固定照搬示例的红衣坐姿少女"
+      ],
+      "source": {
+        "creator": "ダルトワ★TV / @MireilleDartois",
+        "url": "https://x.com/MireilleDartois/status/2048739113558573201",
+        "archive_url": "https://youmind.com/prompts/cute-anime-girl-oil-pastel-16640",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "镜像有完整复现提示与示例；未直读原帖，不能确认是否作者原提示。保留来源，自行改写，不搬运原图。"
+      },
+      "adaptation_note": "镜像具体案例是单人全身坐姿：一腿屈起、一腿前伸，手臂靠在膝上。保留粗颗粒、断色和软混色；不继承示例年龄、发型、服装、性别或固定纸色。不能标成已复现的社区原配方。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "rough-storyboard-line",
+      "name": "随手分镜线稿",
+      "family": "粗糙线稿",
+      "aliases": [
+        "随手线稿",
+        "分镜草稿",
+        "黑白草图",
+        "动作草稿",
+        "潦草分镜"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "用少量黑白草稿线画指定角色，像动画分镜中的动作记录。先交代头、胸腔、骨盆的朝向和重心，再用简洁曲线说明四肢、手势与视线；衣服和头发随姿态画成几组轮廓。允许试探线和未收净的线端，细节只留下角色身份与动作所必需的部分。不要大面积渲染；环境只画帮助理解站位或接触关系的几笔。若只要单幅就只画一个场景，不自动拼出漫画页。",
+      "avoid": [
+        "细腻素描调子和精修线稿",
+        "自动生成多格或字幕",
+        "省略关键接触关系使姿态难懂"
+      ],
+      "source": {
+        "creator": "ヤノ / @Ryuki_Yano",
+        "url": "https://x.com/Ryuki_Yano/status/2079918378417111109",
+        "archive_url": "https://youmind.com/prompts/rough-storyboard-sketch-style-29609",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "读到公开镜像提示与示例；原X不可读、文字出处状态未确认。本卡扩写为独立人物画法，不收录原文。"
+      },
+      "adaptation_note": "源描述只用最低限度线条记录姿态、运动和必要环境，明确黑白；本卡加入全身动作的重心与连接检查，扩展内容属于小画家适配。适合动作草样，不应自动替代用户要的完成插画。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "pencil-rough-design",
+      "name": "铅笔设计草图",
+      "family": "粗糙线稿",
+      "aliases": [
+        "铅笔草图",
+        "设计稿",
+        "铅笔初稿",
+        "粗铅笔人物"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "sheet"
+      ],
+      "prompt": "把指定角色画成认真推敲中的铅笔设计草图。以轻线搭结构、较深的几笔确定主要轮廓，保留少量辅助线和修改痕迹；脸部、发型、服装的大形与连接清楚，装饰只选择能辨认角色的部分。用短排线轻轻区分转面与遮挡，不把整幅涂成厚重调子。让线条有起落、疏密和停顿，局部留白，呈现尚未上色的构思状态。景别、动作和人物比例按本次要求安排。",
+      "avoid": [
+        "摄影式石墨超写实",
+        "给成品叠一层假草稿纹理",
+        "擅自加标注文字和工程尺寸"
+      ],
+      "source": {
+        "creator": "シング / @thingnld",
+        "url": "https://x.com/thingnld/status/2001281464365908449",
+        "archive_url": "https://youmind.com/prompts/convert-graphic-to-pencil-rough-design-2375",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "镜像含一句提示和两张示例，回链到原作者；原帖未独立读到，未见单独许可。较完整的中文指令为本次原创扩写。"
+      },
+      "adaptation_note": "原镜像提示很短，仅要求仔细画成铅笔粗设计；本卡关于结构线、选择性加深和人物适配是原创操作化，不应归称作者逐项方法。与分镜线稿的区别是形体设计推敲，动态叙事不是唯一目标。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "monochrome-manga-screentone",
+      "name": "黑白网点日漫",
+      "family": "日系漫画",
+      "aliases": [
+        "黑白日漫",
+        "网点漫画",
+        "日常漫画",
+        "少女漫画黑白",
+        "青年漫画黑白"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "把指定角色画成黑白日漫原稿。用有轻重的墨线组织五官、发束和衣褶，黑色实块压住关键阴影，浅灰网点与少量排线分出皮肤、衣物和空间层次。表情和肢体表演细腻克制，依靠眼神、姿态与停顿传达情绪。保留干净白区，让轮廓和前后遮挡易读。单幅请求不加分格；需要漫画页时再安排连续动作与视线衔接。文字、气泡和拟声词只按用户提供的内容加入。",
+      "avoid": [
+        "灰阶照片滤镜",
+        "网点覆盖五官造成脏乱",
+        "默认生成对白、旁白或固定九格"
+      ],
+      "source": {
+        "creator": "けいすけ / @kei31",
+        "url": "https://x.com/kei31/status/2097453957555835344",
+        "archive_url": "https://youmind.com/prompts/office-woman-stray-cat-manga-34069",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "镜像包含带示例的完整复现描述和原帖回链；未确认原作者是否发布该逐字提示。本卡从画面机制独立改写。"
+      },
+      "adaptation_note": "镜像案例是上班族与流浪猫的九格故事，含下蹲喂猫等动作；仅取墨线、网点、克制表演和连续性，移除固定人物、对白与猫数量。视为可研究的风格描述，未独立生图验证。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "pastel-anime-freeze",
+      "name": "粉彩动画定格",
+      "family": "日系动画",
+      "aliases": [
+        "粉彩动画",
+        "80年代动画定格",
+        "粉笔动画",
+        "热血定格画"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "将指定角色的一个关键动作画成老动画中的粉彩定格画。保留有张力的身体倾斜、伸展方向和脸部情绪，用粗涩粉彩扫出大块明暗；轮廓可局部松开，颜色堆叠有干燥颗粒与不均匀擦痕。头发和衣服沿动作方向概括，汗滴或少量动态笔触只在情境需要时出现。强调动作停住那一刻的力度，人物仍是明确的二维绘画，背景简化以留出动作空间，不强制做成头像。",
+      "avoid": [
+        "电影式三维光效",
+        "颗粒变成全图均匀噪点",
+        "不分角色一律拳击和汗水"
+      ],
+      "source": {
+        "creator": "TT / @thierrybezier",
+        "url": "https://x.com/thierrybezier/status/2118769805587054692",
+        "archive_url": "https://youmind.com/prompts/anime-freeze-frame-pastel-art-37376",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "YouMind公开镜像与开源合集均展示短提示和示例；原X未读到，未确认原提示版权许可。本卡提炼并扩写，不复制原图。"
+      },
+      "adaptation_note": "原镜像例是拳手出拳的八十年代粉彩冻结画面，收录于 Nano Banana Pro 合集。本卡不继承拳击动作，干颗粒媒材与油画棒的湿润堆色有所区分；无专用语法，适配到其他模型仍需生成检验。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "retro-independent-game",
+      "name": "复古独立游戏手绘",
+      "family": "复古同人",
+      "aliases": [
+        "旧版小画家",
+        "原头像风格",
+        "千禧年同人",
+        "2000年代独立游戏",
+        "复古日系独立游戏",
+        "旧版复古独立游戏头像"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "以2000年代日系独立游戏角色绘画为方向，用有个性的面部与轮廓、自然变化的手绘线条、清楚底色和克制的数字阴影描绘本次角色。保留原设的发型、衣装、配色和标志特征；简化非关键细节，神态随角色决定。景别、动作和比例按本次要求组织，头像、半身、全身与场景各自使用相应构图。",
+      "avoid": [
+        "无关的商业精修",
+        "统一五官和姿势",
+        "把头像裁切强加给全身"
+      ],
+      "source": {
+        "creator": "用户提供的原始21节框架",
+        "url": null,
+        "archive_url": null,
+        "evidence": "user-provided",
+        "prompt_origin": "user-provided",
+        "original_post_read": true,
+        "license_note": "用户提供的原始21节框架完整归档。本卡与其他画法一起由小画家统一选用。"
+      },
+      "adaptation_note": "提炼原框架中的画法特征，与其他画法同级选用；景别由当前要求决定，原21节作为来源资料按需查阅。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "flat-chibi-sticker",
+      "name": "扁平Q版贴纸",
+      "family": "日系卡通",
+      "aliases": [
+        "扁平Q版",
+        "Q版贴纸",
+        "可爱贴纸",
+        "二次元贴纸",
+        "扁平贴纸",
+        "白边贴纸",
+        "圆底贴纸"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "sheet"
+      ],
+      "prompt": "将指定角色概括成扁平Q版贴纸。保留独特发型、主要服装色块和招牌配饰，用圆润但清楚的外轮廓、简化五官和少量平涂阴影表现神情；身体可以短小，动作要完整易读。把细碎花纹收成几处重点，色块彼此分明，避免渐变与材质反光。用户要贴纸时沿整个角色加统一白色贴纸边，否则保留普通透明轮廓。背景保持干净，一张图默认一个独立角色。",
+      "avoid": [
+        "三维盲盒或塑料公仔",
+        "默认画成九宫格表情包",
+        "白边、圆框和装饰盖住角色"
+      ],
+      "source": {
+        "creator": "ZHO / @ZHO_ZHO_ZHO",
+        "url": "https://x.com/ZHO_ZHO_ZHO/status/1908044836953108490",
+        "archive_url": "https://github.com/jamez-bondos/awesome-gpt4o-images#cases-28",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "合集案例28将提示署名给ZHO，图像另标jamez-bondos与CC BY 4.0；这不等于核实原作者提示的独立许可。本卡原创改写，不收录示例图。"
+      },
+      "adaptation_note": "原案例是照片转扁平Q版贴纸，带厚白边和圆形色区；本卡只在明确贴纸请求时启用白边，移除默认圆框。可爱全身会有Q版比例，必须由风格触发，不能挤占普通全身分支。 同一来源的圆底白边版本已合并到本卡，明确要求圆底时再加入圆形色区，不把转贴或构图变化重复计数。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "cinematic-cel-anime",
+      "name": "电影感赛璐珞人物",
+      "family": "日系动画",
+      "aliases": [
+        "电影感动漫",
+        "精致赛璐珞",
+        "半写实日系",
+        "90年代海报动漫"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用电影感二维动漫插画描绘指定角色：清晰而有力度的轮廓配合明确的赛璐珞阴影，皮肤和头发只在少数位置加入柔和的绘画过渡。五官保持个性和表演感，发束有方向、服装有体积，细节集中于脸与动作焦点。以协调的冷暖关系组织主光、环境暗部和局部边缘亮色，色彩略含旧海报的沉静感。姿态和景别由本次要求决定，保持二维结构，不套用统一的长腿或小脸模板。",
+      "avoid": [
+        "自动变成摄影或三维人物",
+        "泛滥辉光、颗粒和胶片损伤",
+        "每个角色都被画成同一张精致脸"
+      ],
+      "source": {
+        "creator": "Zayan / @HustleXR",
+        "url": "https://x.com/HustleXR/status/2096437155606196729",
+        "archive_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "已读开源合集案例79的提示、三张示例链接和署名；合集标CC BY 4.0并说明社区收集，原作者授权未单独核实。本卡原创改写并保留来源。"
+      },
+      "adaptation_note": "该来源明确偏精修半写实、赛璐珞与绘画渐变混合，和旧头像框架的简朴复古不同，作为独立选择保留。移除固定蓝橙配色、9:16与高光眼要求；未把Raycast占位符或模型标签当真实参数。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "colored-action-manga",
+      "name": "彩色动作漫画",
+      "family": "日系漫画",
+      "aliases": [
+        "动作漫画",
+        "热血彩漫",
+        "彩色漫画",
+        "动感日漫"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "把指定角色画成彩色动作漫画。先用身体朝向、透视缩短和清楚的受力关系组织动作，再用有力度的黑线、硬边暗部和鲜明色块强化节奏；局部加入排线、网点和短促飞白，保留手绘冲劲。速度线集中沿真实运动方向，亮暗对比突出脸、手势或关键道具。若用户要单幅就完成一个有力瞬间，若要漫画页再安排景别变化。不要自动增加台词、魔法效果或无关符号。",
+      "avoid": [
+        "动作被光效和墨点遮住",
+        "全页每一格都用同样景别",
+        "固定转换成五到七格或添加英文拟声词"
+      ],
+      "source": {
+        "creator": "Anissa / @SimplyAnnisa",
+        "url": "https://x.com/SimplyAnnisa/status/2053123747604033667",
+        "archive_url": "https://youmind.com/prompts/dynamic-manga-page-illustration-19223",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "已读带两张示例的镜像提示和原帖回链；未独立读X，无法确认逐字来源与单独许可。本卡自行归纳改写。"
+      },
+      "adaptation_note": "源描述为彩色多格漫画页，包含透视、动态姿态、速度线、网点和粗线纹理。本卡保留画法，把页面格数、对白和效果交给任务需要；与黑白日常漫画在彩色、强对比和动态表达上区分。",
+      "collection_group": "鼠绘、草稿与动漫"
+    },
+    {
+      "id": "watercolor-blob-doodle",
+      "name": "水彩色团小涂鸦",
+      "family": "水彩与绘本",
+      "aliases": [
+        "水彩色团",
+        "水彩涂鸦",
+        "软软的水彩小人"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "先把角色概括成几块有呼吸感的水彩色团，用半透明颜色的重叠交代头发、身体与衣服。颜料边缘自然晕开，局部积色，少数位置用细铅笔或钢笔补出略有轻重的短线。五官画得简洁，神态依靠眼睛的位置和嘴角的小变化。造型圆润松弛，但保留角色的发型、配饰与关键色块。整体平展、轻盈，像用少量水彩和笔尖随手完成的一页小绘本。",
+      "avoid": [
+        "封闭粗线框住每块颜色",
+        "塑料般平滑的渐变",
+        "细节压满整个色团"
+      ],
+      "source": {
+        "creator": "Gagan Singh / @GaganSingh8u",
+        "url": "https://x.com/GaganSingh8u/status/2007340147508125728",
+        "archive_url": "https://picxstudio.com/templates/10448-watercolor-blob-doodle-identity-preservation-prompt",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。"
+      },
+      "adaptation_note": "提取色团造型、少量笔线和颜料晕染；移除原帖指定的真人身份模板、固定性别年龄和固定粉彩。透明输出时只保留角色内部的水彩纹理，不铺纸色。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "kraft-colored-pencil",
+      "name": "牛皮纸彩铅",
+      "family": "铅笔与粉彩",
+      "aliases": [
+        "牛皮纸彩铅",
+        "棕纸彩铅",
+        "有色纸上画彩铅"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "把牛皮纸本身的棕色当作画面的中间调，暗部用几层轻压的彩铅排线慢慢叠深，亮部用浅色和白色铅笔提出来。让笔触顺着脸部转折、毛发走向和衣料褶皱变化，纸面细小颗粒从颜色间露出。保留一些未涂满的区域，轮廓有松有紧，重点落在角色的神态和标志性形状。颜色可以鲜明，但始终像落在有色纸上的真实笔迹，不把所有位置涂成同样厚实。",
+      "avoid": [
+        "把纸色完全涂没",
+        "空气刷抹平排线",
+        "全图覆盖均匀噪点代替纸纹"
+      ],
+      "source": {
+        "creator": "Alexandra Aisling / @AllaAisling",
+        "url": "https://x.com/AllaAisling/status/1939828294406361261",
+        "archive_url": "https://www.wikiprompt.org/colored-pencil-on-kraft-paper",
+        "evidence": "prompt-only",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "Wikiprompt 页脚声明 CC BY-SA，原帖授权未另行确认。此卡独立改写画法机制并标注作者与来源，不收录原图。"
+      },
+      "adaptation_note": "已读到的来源仅含简短彩铅模板，未看到结果图，故标为 prompt-only。牛皮纸底是此画法的重要条件；明确选此卡可使用棕纸，用户另指定透明或纯白时以其要求为准，并保留彩铅叠色而不强加棕底。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "pencil-storybook",
+      "name": "轻彩铅小绘本",
+      "family": "铅笔与粉彩",
+      "aliases": [
+        "铅笔绘本",
+        "细线彩铅绘本",
+        "轻轻的彩铅",
+        "点眼绘本"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "用轻柔的铅笔和细墨线画出角色，线条偶有停顿和轻微摆动，交叉排线只放在少数转折处。彩铅上色薄而透气，细小纸纹和来回涂色的方向可见。面部压缩成少量清楚的形状，眼神与手势保持自然，衣服与配饰留出能认出角色的细节。颜色柔和但不全变成同一种浅色，画面有充足留白，像亲切的小绘本插页，动作比装饰更醒目。",
+      "avoid": [
+        "浓重描边和厚阴影",
+        "大而闪亮的动漫眼睛",
+        "一味放大头部的Q版模板"
+      ],
+      "source": {
+        "creator": "Sairah / @Sairah_0",
+        "url": "https://x.com/Sairah_0/status/2090664691043545127",
+        "archive_url": "https://www.meigen.ai/prompt/2090664691043545127",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。"
+      },
+      "adaptation_note": "保留原帖的细墨线、铅笔和彩铅组合；将原帖统一点眼、玫瑰颊、可爱比例改为角色适配选项，不预设人物年龄或性别。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "watercolor-pencil-decoration",
+      "name": "水彩彩铅叠色绘本",
+      "family": "水彩与绘本",
+      "aliases": [
+        "水彩彩铅混合",
+        "装饰性绘本",
+        "色块叠色绘本",
+        "大龙绘本"
+      ],
+      "suitable": [
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "先铺水彩和水粉的大色块，保留每一块内部不均匀的含水量、沉色和笔刷方向，边缘有水痕，相邻色块略微透明叠压。再用接近底色的彩铅补轮廓和短排线，有些形状只靠颜色边界成立。画面偏平面装饰，前后关系由遮挡和冷暖深浅建立。角色与植物、物件各有明确形状，细节疏密有变化，深色可用靛蓝或深紫，整体像真正分层画出的纸上绘本。",
+      "avoid": [
+        "黑线把所有形状圈满",
+        "透视和体积阴影盖过平面装饰",
+        "把统一纸纹滤镜当作材料表现"
+      ],
+      "source": {
+        "creator": "大龙 / @JackieLiu_13",
+        "url": "https://x.com/JackieLiu_13/status/2120182176390037876",
+        "archive_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "YouMind 合集声明 CC BY 4.0，但原帖与示例图权利仍需分别确认。此卡重新编写画法机制，保留出处，不收录原图。"
+      },
+      "adaptation_note": "读取了 YouMind 第 69 项完整提示与 4 张示例的记录，但 X 原帖不可读，合集混有转录与重构，不能确认这条的原提示归属。保留分层材料工艺；不继承角色必须仅占画高六分之一、统一眼睛、固定森林野餐及装饰物。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "vintage-gouache-storybook",
+      "name": "温厚水粉故事绘本",
+      "family": "水彩与绘本",
+      "aliases": [
+        "水粉故事绘本",
+        "老绘本厚涂",
+        "温厚的绘本",
+        "纸上水粉"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "以有覆盖力的水粉组织角色和环境的大块颜色，再用少量水彩把柔和过渡铺开。保留柔软的笔刷边、局部叠色和纸面纹理，轮廓用细而不抢眼的手绘线收住。角色的五官清楚而舒展，衣物和周围物件可以有耐看的细节，光线像安静的自然日光。颜色厚实、温暖，冷色作为呼应，形成传统故事书里完整的一幅画，画面的丰富来自物体之间的关系与笔触层次。",
+      "avoid": [
+        "数码亮面和塑料高光",
+        "全部边缘锐利得像剪贴",
+        "用统一泛黄覆盖真实色彩关系"
+      ],
+      "source": {
+        "creator": "Sairah / @Sairah_0",
+        "url": "https://x.com/Sairah_0/status/2117849881054437427",
+        "archive_url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2/blob/main/README.md",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "YouMind 合集声明 CC BY 4.0，但原帖与示例图权利仍需分别确认。此卡重新编写画法机制，保留出处，不收录原图。"
+      },
+      "adaptation_note": "读取 YouMind 第 70 项正文和 2 张示例记录；原帖不可读，未将合集文字确认为原作者逐字提示。保留较饱满水粉绘本质感，不强制秋天色系、满幅背景或照搬照片的构图。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "lineless-gouache-fashion",
+      "name": "无轮廓水粉时装插画",
+      "family": "厚涂与编辑插画",
+      "aliases": [
+        "无轮廓厚涂",
+        "水粉时装插画",
+        "色块时装画",
+        "没有描边的厚涂"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "sheet"
+      ],
+      "prompt": "用不透明色面的边界直接塑造人物，衣服、皮肤和头发都由几笔有方向的厚色组成，留下刷毛划痕、干刷缺口和不完全均匀的覆盖。将注意力放在衣服的剪裁、姿态与整体剪影上，脸部只保留足够辨认的简洁信息。比例可以有时装插画的舒展感，仍服从角色原本的体型。配色从服装中提炼，色块之间分得清楚，画面像杂志里独立、利落的一组手绘人物。",
+      "avoid": [
+        "重新补上整圈黑色描边",
+        "把水粉抹成光滑数码塑形",
+        "把所有体型统一拉成长腿模特"
+      ],
+      "source": {
+        "creator": "ミヤマ / @mmmiyama_D",
+        "url": "https://x.com/mmmiyama_D/status/2054494839627301092",
+        "archive_url": null,
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。",
+        "link_note": "已移除不稳定转载链接；保留既有作者原帖链接。作者原帖内容未独立核实，证据状态沿用收录记录。"
+      },
+      "adaptation_note": "提取无轮廓、干刷和服装剪影的画法；不继承示例里的双胞胎、强制多人或固定颜色。另一转载指向同线程 2054494843255316600，保留本次实际阅读页面所链接的原帖。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "expressionist-linocut",
+      "name": "表现主义木刻人物",
+      "family": "版画与刻线",
+      "aliases": [
+        "表现主义木刻",
+        "粗刻版画人物",
+        "黑块木刻",
+        "有力度的刻刀线"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "先用相互咬合的黑色大块立住角色的轮廓，再像在木板上刻去亮部一样，用有方向的粗细刀痕切出面部、头发和衣褶。让部分黑块连成有重量的整体，保留少量尖锐的转折与被刻开的白线。色彩控制在黑色和少数套色里，印墨有厚薄与局部漏印，边缘带手工压印的力度。表情和姿态可以鲜明、紧张或安静，由角色本身决定，画面的力量来自黑白关系。",
+      "avoid": [
+        "平均撒满无意义的刮痕",
+        "柔滑渐变代替刻线",
+        "把每处轮廓刻成等粗条纹"
+      ],
+      "source": {
+        "creator": "simply / @kingofdairyque",
+        "url": "https://x.com/kingofdairyque/status/2071618707424752121",
+        "archive_url": null,
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。",
+        "link_note": "已移除不稳定转载链接；保留既有作者原帖链接。作者原帖内容未独立核实，证据状态沿用收录记录。"
+      },
+      "adaptation_note": "原示例为人物与黑猫；此卡只保留黑块、刻线、套色结构，不自动添加黑猫、金色光环或样本性别。与其他木刻卡可能同族，整合时可作为更重黑白构成的版本保留或合并。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "colored-engraved-portrait",
+      "name": "彩色蚀刻人物插画",
+      "family": "版画与刻线",
+      "aliases": [
+        "彩色蚀刻",
+        "精细铜版人物",
+        "排线彩墨",
+        "复古刻线插画"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "sheet"
+      ],
+      "prompt": "用细密但有分组的墨线塑造角色，线条顺着面部转折、发束和衣褶走向交织，暗部由排线密度与少量点描逐渐累积。把彩色墨层叠在刻线之间，让角色原本的颜色在透明套色中保留下来。五官保持清楚，头发和服饰可以精细，但细节围绕主要形状安排。整体像一幅经过彩墨套印的精致蚀刻插画，远看先读出人物，近看才看到线条的耐心和层次。",
+      "avoid": [
+        "无差别铺满花纹与首饰",
+        "平滑肤色覆盖蚀刻线",
+        "黑线密成无法辨认的噪声"
+      ],
+      "source": {
+        "creator": "Elsa Sofia / @ElsaSofia__AI",
+        "url": "https://x.com/ElsaSofia__AI/status/2094380460021539085",
+        "archive_url": "https://gptimgprompts.com/prompt/45878860",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。"
+      },
+      "adaptation_note": "镜像正文提供完整画法与结果图，但它转引 YouMind，原作者提示归属未直接验证。移除示例的墨镜、红发、繁复刺绣、黑色锦缎背景与姓名标题；只移植精细刻线和彩墨叠印。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "playful-cubist-portrait",
+      "name": "俏皮立体主义人物",
+      "family": "几何与平面人物",
+      "aliases": [
+        "俏皮立体主义",
+        "几何拼面人物",
+        "立体主义头像",
+        "抽象小脸"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "sheet"
+      ],
+      "prompt": "把角色的脸、头发和衣服拆成几块有趣的几何平面，用不对称的安排组织眼睛、鼻子与嘴巴。五官可以简化成圆点、弧线和短折线，头发用有方向的角形色块，仍保留识别角色所需的轮廓和特征。少量鲜明颜色并置，粗而朴素的轮廓穿插其间，局部擦入油画棒颗粒或手刷痕迹。画面平而有张力，像一幅带孩子气的现代人物版画，表情轻巧，形状关系大胆。",
+      "avoid": [
+        "写实五官与几何脸拼接",
+        "渐变体积冲淡平面形状",
+        "自动添加海报文字和黑底"
+      ],
+      "source": {
+        "creator": "Chillai Kalan / @ChillaiKalan__",
+        "url": "https://x.com/ChillaiKalan__/status/2054457447142805832",
+        "archive_url": null,
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。",
+        "link_note": "已移除不稳定转载链接；保留既有作者原帖链接。作者原帖内容未独立核实，证据状态沿用收录记录。"
+      },
+      "adaptation_note": "保留原帖立体主义分面、符号五官和粉彩印刷颗粒；不搬用指定模特、长脖子或黑背景。以画法描述取代对单一艺术家的点名模仿。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "naive-wax-crayon",
+      "name": "稚拙蜡笔记忆画",
+      "family": "铅笔与粉彩",
+      "aliases": [
+        "稚拙蜡笔",
+        "像小时候画的",
+        "笨拙蜡笔绘本",
+        "蜡笔回忆"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "用蜡笔的粗细线和来回擦涂画出角色，线条会轻轻摇摆，颜色留下颗粒、空隙和局部叠擦的厚痕。把手、脸和衣服概括成简单柔和的形状，神态和人物之间的动作关系要一眼能读懂。允许根据情绪重新安排明快颜色，让少数关键颜色继续帮助辨认角色。构图像认真保存一段生活记忆，略显笨拙却有热情，细节选择凭感觉，不把每一块都涂得规矩整齐。",
+      "avoid": [
+        "做成幼儿身体比例模板",
+        "均匀颗粒滤镜覆盖精细线稿",
+        "为了拙感制造断肢和错接"
+      ],
+      "source": {
+        "creator": "@genel_ai",
+        "url": "https://x.com/genel_ai/status/2052584200105312378",
+        "archive_url": "https://www.evoworx.co.jp/blog/ai-prompt_illustration/",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。"
+      },
+      "adaptation_note": "已阅读转载第 4 节提示与示例记录。保留蜡笔颗粒、颜色游戏和记忆感，不复制原示例的人物年龄；鲜明角色的关键配色仍应有可辨识的呼应。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "expressive-charcoal-creature",
+      "name": "炭笔动物神态速写",
+      "family": "炭笔与墨洗",
+      "aliases": [
+        "炭笔动物",
+        "粗炭笔宠物",
+        "有神态的动物速写",
+        "黑灰动物肖像"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用粗炭条和擦抹的灰面抓住动物或非人角色最有表现力的姿态。沿着毛发、耳朵和颈部的方向落下快速重线，局部用橡皮擦出亮边，保留断开的轮廓和未画完的地方。适度突出原有的警觉、慵懒或好奇，不改变物种的面部结构。大部分画面只用黑、灰和留白，最多从角色身上取一两个颜色作粉彩点缀，像在旅途中迅速记下一次有趣的相遇。",
+      "avoid": [
+        "给动物补上人的五官",
+        "把粗炭笔磨成精细照片素描",
+        "全色铺满掩盖黑灰力量"
+      ],
+      "source": {
+        "creator": "蛋黄堡 / @Hamburgerai",
+        "url": "https://x.com/Hamburgerai/status/2094080230709461084",
+        "archive_url": "https://www.wikiprompt.org/exaggerated-charcoal-animal-travel-portrait-prompt",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "Wikiprompt 页脚声明 CC BY-SA，原帖授权未另行确认。此卡独立改写画法机制并标注作者与来源，不收录原图。"
+      },
+      "adaptation_note": "只取原提示下半部分的炭笔动物画法；取消上半部保留照片、上下对比、情绪英文大字和旅行海报版式。此卡优先用于动物与非人角色，不强行拟人。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "gestural-charcoal-ink",
+      "name": "风感炭笔墨洗人物",
+      "family": "炭笔与墨洗",
+      "aliases": [
+        "风感墨洗",
+        "炭笔墨洗",
+        "松动的人物速写",
+        "有风的黑白人物"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用炭笔的软灰面和稀释墨色建立人物，再用几笔宽而干的黑色刷痕带出姿态。五官与关键面部转折稍作收拾，头发、衣服和次要边缘逐渐松开，允许轮廓断续、擦痕和少量寻找形状的线。头发与衣料的方向跟随动作或风势，浓黑、淡灰与大块留白互相牵引。整幅像一次有把握的快速写生，笔触有速度，人物仍清楚，完成度的差异成为画面的节奏。",
+      "avoid": [
+        "照片脸贴在速写身体上",
+        "每根头发都精描到底",
+        "强制随机更换发型服装和视线"
+      ],
+      "source": {
+        "creator": "Clair Edit / @clairedit",
+        "url": "https://x.com/clairedit/status/2100176860931850647",
+        "archive_url": null,
+        "evidence": "prompt-and-image",
+        "prompt_origin": "author-shared",
+        "original_post_read": false,
+        "license_note": "作者在镜像原帖中要求使用时署名。保留 @clairedit 与原帖链接；本卡重新编写画法，不收录原图，原帖商业授权未另行确认。",
+        "link_note": "已移除不稳定转载链接；保留既有作者原帖链接。作者原帖内容未独立核实，证据状态沿用收录记录。"
+      },
+      "adaptation_note": "已读到含作者 Original prompt concept 声明的原帖镜像与完整提示，并非直接读取 X 页面。保留材料和松紧节奏，删除原提示强制随机姿态、禁止看镜头、按性别刻板搭配服装等规则。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "sumi-e-action",
+      "name": "浓淡水墨动作画",
+      "family": "炭笔与墨洗",
+      "aliases": [
+        "水墨动作",
+        "写意墨色人物",
+        "浓淡墨画",
+        "墨笔动作"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "先用几笔有速度的墨线确定角色的动作方向，让起笔、顿挫和收笔都参与塑形。浓墨负责最有力的转折与剪影，淡墨晕开身体和衣物的大关系，干笔擦出少量质感。关键面部、关节和持物位置保持清楚，其他地方可以由墨色浓淡与留白补全。动作的张力来自身体重心和笔势呼应，整个画面像一次连续的落笔，墨有浓淡干湿，空白也属于构图。",
+      "avoid": [
+        "把水墨变成烟雾特效包围写实人物",
+        "每处都同样浓黑",
+        "无关墨点遮住动作接触处"
+      ],
+      "source": {
+        "creator": "Shushant Lakhyani / @shushant_l",
+        "url": "https://x.com/shushant_l/status/1944630483339600210",
+        "archive_url": "https://www.wikiprompt.org/samurai-sumi-e-ink-painting-prompt",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "Wikiprompt 页脚声明 CC BY-SA，原帖授权未另行确认。此卡独立改写画法机制并标注作者与来源，不收录原图。"
+      },
+      "adaptation_note": "来源是简短的武士水墨动作模板并有示例图；此卡扩展落笔、浓淡与动作结构，不默认角色是武士，不添加刀剑。不是现代日系动漫速写卡。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "expressive-oil-gouache",
+      "name": "刮刀油画水粉厚涂",
+      "family": "厚涂与编辑插画",
+      "aliases": [
+        "刮刀厚涂",
+        "表现性油画",
+        "油画水粉",
+        "有笔触的厚涂"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用厚薄不同的颜料塑造角色，较大的油画笔触和刮刀色面先概括体积，再在五官与重要接触处补少量准确细节。头发沿着体积转折成束落笔，衣服褶皱由冷暖色面和画笔方向交代。保留叠色、干刷、刮痕与局部画布颗粒，让颜色在边缘相遇而非全部揉匀。亮部和暗部都能看见手工处理，画面有具象绘画的结构，也保留表达性的笔触，整体始终是一幅画。",
+      "avoid": [
+        "以摄影皮肤加厚油画滤镜",
+        "颜料浮雕变成3D材质展示",
+        "把全身细节都画成同样大小的碎笔触"
+      ],
+      "source": {
+        "creator": "Harboris / @harboriis",
+        "url": "https://x.com/harboriis/status/2103015777360392379",
+        "archive_url": "https://www.wikiprompt.org/photograph-to-expressive-oil-and-gouache-painting-transforma",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "Wikiprompt 页脚声明 CC BY-SA，原帖授权未另行确认。此卡独立改写画法机制并标注作者与来源，不收录原图。"
+      },
+      "adaptation_note": "来源原本为整张照片转画；只保留油画、水粉、刮刀与具象结构，不继承必须编辑原像素、原构图不可改或必须上传照片的规则。此卡允许新构图，并保持二维绘画身份。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "cyan-urban-watercolor",
+      "name": "单色建筑水彩",
+      "family": "少量风景",
+      "aliases": [
+        "蓝色建筑水彩",
+        "单色城市速写",
+        "建筑水彩",
+        "清淡街景水彩"
+      ],
+      "suitable": [
+        "scene"
+      ],
+      "prompt": "用细而松动的墨线抓住街道与建筑的主要透视，窗户、屋檐和楼梯有取舍地出现，不逐格描完。以同一色相的浅深水彩铺出受光面、阴影与远近，水色在局部边缘自然散开。让街道或台阶把视线引向一个清楚的远景重点，人物若出现只是尺度与生活气息的提示。保留大片明亮空处和轻薄笔触，像一本城市写生簿里的安静一页，建筑清晰，空气通透。",
+      "avoid": [
+        "建筑照片套蓝色滤镜",
+        "所有窗户细节平均铺满",
+        "自动添加城市名日期和路牌文字"
+      ],
+      "source": {
+        "creator": "@jzaib4269",
+        "url": "https://x.com/jzaib4269/status/2054242436650827836",
+        "archive_url": "https://www.evoworx.co.jp/blog/ai-prompt_illustration/",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "license_note": "来源帖及示例图权利归原作者；未确认原帖授权。此卡为画法机制的中文重新编写，保留出处，不收录原图。"
+      },
+      "adaptation_note": "已阅读转载第 14 节完整提示与示例记录。移除纽约、帝国大厦和固定英文标题，只保留建筑线描、单色水彩和透视留白；蓝色是原帖示例，用户可指定其他单色。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "modern-graphic-novel",
+      "name": "现代美漫人物",
+      "family": "漫画与图像小说",
+      "aliases": [
+        "现代美漫",
+        "图像小说人物",
+        "美式漫画",
+        "漫画英雄感"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "用有力度的墨线和利落边缘组织人物，保留接近真实的身体结构，将主要体块概括得鲜明有力。阴影分成清楚的大块，明暗交界干脆，皮肤只在少数位置轻轻衔接。亮色与略带粗粝的暗色并置，关键转折可用锐亮的边缘高光强调。头发顺着发束流动，细节集中在神态、手势和标志性装备，局部墨迹为动作添一点冲力，整体具有现代图像小说的强烈阅读感。",
+      "avoid": [
+        "把所有角色改成壮硕超级英雄",
+        "肤色柔化冲掉漫画明暗块",
+        "喷溅墨点铺满面部和动作"
+      ],
+      "source": {
+        "creator": "Zayan / @HustleXR",
+        "url": "https://x.com/HustleXR/status/2100100831945408531",
+        "archive_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "YouMind 合集声明 CC BY 4.0，原帖及示例图权利需分别确认。原 X 页面不可直接读取，未将合集文字确认为作者逐字原提示；本卡重新编写画法机制并保留出处，不收录原图。"
+      },
+      "adaptation_note": "实际阅读合集第 68 项完整画法提示与 4 张示例记录，原 X 页不可访问。提取墨线、块面阴影、有限皮肤衔接及锐亮高光；英雄式体块只在角色适合时采用，不强加壮硕体型、固定纵横比或超英服装。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "ballpoint-zine-drawing",
+      "name": "圆珠笔独立刊物插画",
+      "family": "墨线与手绘刊物",
+      "aliases": [
+        "圆珠笔人物",
+        "密线圆珠笔",
+        "地下刊物插画",
+        "圆珠笔zine"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "sheet"
+      ],
+      "prompt": "用圆珠笔般细而连贯的线反复叠出人物，密集交叉排线、细短线和少量寻找形状的辅助线共同塑造明暗。重点部位耐心刻画，外围保留不整齐的笔迹和局部未收住的边缘，线的密度顺着身体与衣物转折变化。整体采用单色墨迹，兼有精细观察与独立刊物的生涩实验感；若要求海报，可用一整块鲜明底色衬托黑线，人物本身仍完全由手绘线条成立。",
+      "avoid": [
+        "整齐等距的电脑排线",
+        "用大面积灰色渐变代替笔线",
+        "自动添加假注释和手写乱码"
+      ],
+      "source": {
+        "creator": "Zayan / @HustleXR",
+        "url": "https://x.com/HustleXR/status/2098087685348892674",
+        "archive_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "YouMind 合集声明 CC BY 4.0，原帖及示例图权利需分别确认。原 X 页面不可直接读取，未将合集文字确认为作者逐字原提示；本卡重新编写画法机制并保留出处，不收录原图。"
+      },
+      "adaptation_note": "实际阅读合集第 70 项完整提示与 2 张示例记录，原 X 页不可访问。保留圆珠笔密线、草图痕迹和 zine 气质；原稿红底、白色批注、版式参数改为用户明确要求时启用，不把它当固定海报模板。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "painterly-semi-realistic-character",
+      "name": "半写实绘画角色",
+      "family": "厚涂与角色概念",
+      "aliases": [
+        "半写实厚涂",
+        "绘画感角色概念",
+        "有笔触的半写实",
+        "电影感角色插画"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "以可信的面部与身体结构为基础，用清楚的笔触、局部干刷和薄薄罩染塑造人物。眼神与关键五官适度精细，头发、衣物和次要边缘逐渐松开，让准确与概括同在。肤色或体表色由角色自身决定，亮部与偏冷的暗部形成微妙变化。方向明确的光线集中照顾表情和姿态，反光保持克制，细腻处仍能看出颜料层次，整体像完成度较高、保留手绘过程的角色概念画。",
+      "avoid": [
+        "摄影面孔加笔触滤镜",
+        "光滑空气刷抹掉画面过程",
+        "统一改成年轻成熟美型脸"
+      ],
+      "source": {
+        "creator": "Zayan / @HustleXR",
+        "url": "https://x.com/HustleXR/status/2096951148515385716",
+        "archive_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md",
+        "evidence": "prompt-and-image",
+        "prompt_origin": "unclear",
+        "original_post_read": false,
+        "license_note": "YouMind 合集声明 CC BY 4.0，原帖及示例图权利需分别确认。原 X 页面不可直接读取，未将合集文字确认为作者逐字原提示；本卡重新编写画法机制并保留出处，不收录原图。"
+      },
+      "adaptation_note": "实际阅读合集第 120 项完整提示与 3 张示例记录，搜索亦见同原帖的 Wikiprompt 转录，仍未直接读到 X。保留绘画写实、干刷罩染和选择性细节，去掉强制成熟面容、固定暖肤色及必须复刻原照片构图的要求。",
+      "collection_group": "绘画与画材"
+    },
+    {
+      "id": "arcade-pixel-clusters",
+      "name": "街机像素块",
+      "family": "像素与马赛克",
+      "aliases": [
+        "8位像素",
+        "街机像素",
+        "像素小人",
+        "像素图标"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "sheet"
+      ],
+      "prompt": "把本次主体画成低分辨率街机像素图，以统一方格建立所有轮廓。先用连贯的大像素簇保住发型、头饰、服装色块和物种特征，再用极少的亮暗像素说明眼神与动作。调色板控制在少数互相区分的颜色，深色轮廓只在需要分离形体处出现，斜线形成有节奏的阶梯。留出清楚的四肢间隙与外部空白，缩小后仍能辨认。背景用白色或按本次要求透明，边缘保持像素硬边，不加柔化、光晕和细碎噪点。",
+      "avoid": [
+        "高清插画外覆像素滤镜",
+        "不同尺寸像素混杂",
+        "过多颜色与抗锯齿软边"
+      ],
+      "source": {
+        "creator": "@egeberkina",
+        "url": "https://x.com/egeberkina/status/1913654508330058064",
+        "archive_url": "https://github.com/jamez-bondos/awesome-gpt4o-images#cases-57",
+        "evidence": "prompt-and-image",
+        "license_note": "汇编示例图署名 @jamez-bondos、CC BY 4.0；本包不复制图。原作者提示词许可未确认，此卡以原创中文吸收方法。",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false
+      },
+      "adaptation_note": "实际读取汇编中英译中的提示词并查看其复现图；原例为物件图标，扩展为人物或非人角色，以像素簇保留识别点。未把8位理解为必须精确使用256色，也未照搬原例主体。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "outlined-tile-mosaic",
+      "name": "方格彩砖马赛克",
+      "family": "像素与马赛克",
+      "aliases": [
+        "像素马赛克",
+        "彩砖马赛克",
+        "黑线方格拼画",
+        "LED拼色"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用密集、等大的正方形色砖拼出本次主体，整张画保持连续可见的黑色细网格，形成彩窗与像素屏之间的装饰效果。人物或动物先有清楚的侧面或正面大轮廓，脸、衣服与标志性部件分别归为容易区分的色区，再以方格内部的色彩变化衔接明暗。允许鲜明而丰富的配色，主体与周围图案保持强对比。场景也用同一方格系统搭建，留出视觉中心；画面始终是平面的拼色图，不表现凸起瓷砖、玻璃反光或真实勾缝。",
+      "avoid": [
+        "取消黑网格而退回普通像素小人",
+        "真实瓷砖或玻璃材质",
+        "细格纹遮没人物轮廓"
+      ],
+      "source": {
+        "creator": "@erikmackinnon",
+        "url": "https://x.com/erikmackinnon/status/2048190288179675290",
+        "archive_url": "https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts/blob/main/data/prompts.json",
+        "evidence": "prompt-only",
+        "license_note": "原作者许可未确认。镜像的上游CC0标记不视为原作者授权；本卡为独立中文方法改写，不打包原文或图片。",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false
+      },
+      "adaptation_note": "读取 tropical-parrot-pixel-mosaic 条目；保留密集黑线正方格、高对比拼色和装饰性，移除固定鹦鹉、雨林与朝右要求。该法强调连续格网，与稀疏的街机像素簇分开。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "torn-magazine-character",
+      "name": "撕纸杂志人物拼贴",
+      "family": "拼贴与剪纸",
+      "aliases": [
+        "杂志拼贴",
+        "撕纸人物",
+        "报刊拼贴",
+        "手工剪贴人物"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "把人物整体重新组织成由杂志和旧报刊碎片拼出的二维拼贴，脸、发型、衣服和道具都由大小不同的纸片构成，保留可辨识的外轮廓与姿势。以暖灰、米褐和棕色为基础，用少量角色关键色作焦点。撕边露出纸纤维，接缝、折痕与轻微压叠阴影清楚可见，让纸片在平面上建立层次。疏密围绕脸和手势变化，报刊文字只当局部材料纹理，不添加可读标语。呈现手工拼装的时尚编辑插画，避免把一张完整照片直接贴进装饰边框。",
+      "avoid": [
+        "照片主体外贴几张装饰纸",
+        "把全部脸部撕碎至不可辨认",
+        "立体纸雕与散乱宣传文字"
+      ],
+      "source": {
+        "creator": "@Sairah_0",
+        "url": "https://x.com/Sairah_0/status/2054502531628486758",
+        "archive_url": "https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts/blob/main/data/prompts.json",
+        "evidence": "prompt-only",
+        "license_note": "原作者许可未确认。镜像的上游CC0标记不视为原作者授权；本卡为独立中文方法改写，不打包原文或图片。",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false
+      },
+      "adaptation_note": "读取 vintage-paper-collage-set 的人物部分；保留撕纸、报刊层叠与暖中性色，把固定自拍女性和时尚品牌移除。同条早餐变体未另拆卡计数。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "midcentury-editorial-shapes",
+      "name": "世纪中叶百科平涂",
+      "family": "平面与贴纸",
+      "aliases": [
+        "世纪中叶现代插画",
+        "世纪中叶插画",
+        "北欧百科插画",
+        "复古百科平涂"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "用世纪中叶儿童百科与北欧编辑插画的平面语言画本次主题。人物和动物由柔软的几何色块构成，五官简约，动作读得清楚；植物、器物或地点线索只放少量，围绕主体形成松散而均衡的非对称组合。使用哑光灰蓝、青绿、鼠尾草绿、淡珊瑚与深蓝，按角色需要调整色彩关系。色面带细微干墨颗粒和叠印痕迹，局部边缘轻轻错位。纸面明亮、中性偏白，留白充分；保留手作印刷感，同时避免泛黄旧纸、光滑企业矢量画和数字渐变。",
+      "avoid": [
+        "整张泛黄做旧",
+        "过度光滑的企业矢量模板",
+        "伴随小物过多挤压主体"
+      ],
+      "source": {
+        "creator": "@Goodmanprotocol",
+        "url": "https://x.com/Goodmanprotocol/status/2062235491588849920",
+        "archive_url": "https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts/blob/main/data/prompts.json",
+        "evidence": "prompt-only",
+        "license_note": "原作者许可未确认。镜像的上游CC0标记不视为原作者授权；本卡为独立中文方法改写，不打包原文或图片。",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false
+      },
+      "adaptation_note": "读取 mid-century-editorial-illustration-system；保留明亮中性纸色、少线几何形、轻印刷纹理及松散组合。去除8K、premium等空泛词，取消固定3:4及固定元素数量。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "blackwhite-engraved-portrait",
+      "name": "黑白刀刻肖像",
+      "family": "版画与印刷",
+      "aliases": [
+        "黑白木刻",
+        "刀刻肖像",
+        "铜版排线肖像",
+        "黑白雕版"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full"
+      ],
+      "prompt": "以黑墨与纸白两种明度画本次角色，构成清晰有力的雕版肖像。先以整块黑色安排头发、衣领和背光区域，再用顺着脸颊、鼻梁、手部或衣褶方向的短线与疏密排线刻出体积。轮廓利落，局部保留略不规则的刀痕，亮部直接露出纸白，五官与关键饰物保持准确。构图围绕神情和姿态，外部留白充足；延伸到半身或全身时沿用同一排线尺度。不要用灰色喷笔代替刻线，也不靠随机旧纸污渍制造年代感。",
+      "avoid": [
+        "灰色照片加黑白滤镜",
+        "均匀排线覆盖所有亮部",
+        "脏纸噪点掩盖真实刻线"
+      ],
+      "source": {
+        "creator": "@LinusEkenstam",
+        "url": "https://x.com/LinusEkenstam/status/2047945401387397317",
+        "archive_url": null,
+        "evidence": "prompt-and-image",
+        "license_note": "已读镜像提示词并查看其示例图；原帖正文未取得，原作者许可未确认。只提供原创中文方法改写，不打包原文或图片。",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false,
+        "link_note": "已移除不稳定转载链接；保留既有作者原帖链接。作者原帖内容未独立核实，证据状态沿用收录记录。"
+      },
+      "adaptation_note": "原例为照片转黑白头部版画，重点是刻线塑形与大块黑墨。此卡取消固定男性、固定居中头部及必须有照片，半身/全身是对同一表现方法的扩展。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "ukiyoe-mineral-woodblock",
+      "name": "矿物套色浮世绘",
+      "family": "版画与印刷",
+      "aliases": [
+        "浮世绘",
+        "江户木版",
+        "套色木版画",
+        "日式木版插画"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "将本次角色与情境组织成江户木版画式的二维构图，以平压的空间和明确前后遮挡展开画面。人物衣褶、头发及环境轮廓使用有雕刻节奏的墨线，大色面采用普鲁士蓝、朱红、黄赭与纸色。衣纹和水云等形状服从画面走势，远近层次靠叠置、大小与留白建立。纸纤维、木纹、轻微渗墨和套色偏移形成印刷感，光照平缓。保留角色身份与服装结构；只有明确要求时代改编时才换成江户服饰，不自动加入富士山、题字、印章或边框。",
+      "avoid": [
+        "现代柔光厚涂冒充木版",
+        "固定富士山与巨浪占据每张画",
+        "未经要求替角色换和服"
+      ],
+      "source": {
+        "creator": "@VoxcatAI",
+        "url": "https://x.com/VoxcatAI/status/1995497350543110411",
+        "archive_url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md",
+        "evidence": "prompt-and-image",
+        "license_note": "YouMind汇编标注CC BY 4.0并说明内容来自社区；原作者许可未单独确认。本卡为原创中文方法改写，不打包原文或样图。",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false
+      },
+      "adaptation_note": "实际读取 Edo-period Ukiyo-e reinterpretation of a modern scene 及查看样图。保留平面透视、矿物色、木纹与套印；现代科技变江户器物的叙事转换仅在用户要求时启用。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "summer-vector-landscape",
+      "name": "夏日彩色旅行图",
+      "family": "平面风景",
+      "aliases": [
+        "彩色旅行海报",
+        "夏日矢量风景",
+        "平面城市插画",
+        "旅行风景图"
+      ],
+      "suitable": [
+        "scene"
+      ],
+      "prompt": "以明快的夏日彩色矢量插画描绘本次地点，选最能辨认的地标、山水或街景关系组织画面。把建筑化成清楚的几何轮廓，树丛、云朵、道路与水面用宽阔色带和重复形状串联；前景稍深，远景简化，使景物层次一眼可读。以阳光黄、暖橙、青绿和深蓝构成鲜明而协调的综合色调，可保留轻微印刷颗粒。若有人物，将其作为有动作的小剪影融入景物。按本次比例安排完整风景，只有用户要求海报文字时才留标题区。",
+      "avoid": [
+        "摄影建筑配矢量边框",
+        "细节线条挤满地标",
+        "自动加城市大标题"
+      ],
+      "source": {
+        "creator": "@michaelrabone",
+        "url": "https://x.com/michaelrabone/status/1913865394139316291",
+        "archive_url": "https://github.com/jamez-bondos/awesome-gpt4o-images#cases-59",
+        "evidence": "prompt-and-image",
+        "license_note": "汇编示例图署名 @jamez-bondos、CC BY 4.0；本包不复制图。原作者提示词许可未确认，此卡以原创中文吸收方法。",
+        "prompt_origin": "community-transcription",
+        "original_post_read": false
+      },
+      "adaptation_note": "读取原提示的夏季彩色矢量海报方向，并查看汇编伦敦复现图；层次、几何地标及综合色关系来自该示例观察，属改写补充。去掉固定伦敦与强制标题，明确只适合风景分支。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "everyday-riso-giant-object",
+      "name": "三墨日常孔版",
+      "family": "版画与印刷",
+      "aliases": [
+        "日常孔版",
+        "三色Riso",
+        "巨物孔版插画",
+        "日常趣味印刷"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "用橙色、橄榄绿、近黑三种墨色，在奶油色纸面上画一个有趣的日常动作；棕色只由橙绿叠印得到。人物头小，四肢圆厚，用概括色块保持身份和动作清楚。让一个与动作有关的普通物件夸张放大或拉长，形成轻巧的视觉笑点，其他道具保持克制。色块有可见的孔版颗粒、粗网点、半透明叠色和轻微套印偏移，局部边缘带干墨缺口。画面留出大块纸色，脸、手与物件接触处必须可读，不加渐变光效或真实立体阴影。",
+      "avoid": [
+        "增加第四种独立墨色",
+        "把颗粒铺成脏污滤镜",
+        "巨物遮住关键动作"
+      ],
+      "source": {
+        "creator": "Vigo Zhao / @VigoCreativeAI",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/styles/everyday-riso/style.json",
+        "archive_url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/styles/everyday-riso/style.json",
+        "evidence": "prompt-and-image",
+        "license_note": "原作者style.json提示词采用CC BY 4.0（ https://creativecommons.org/licenses/by/4.0/ ），署名Vigo Zhao / @VigoCreativeAI。本卡为中文改写与角色适配；预览图仅供研究，未打包。",
+        "prompt_origin": "author-shared",
+        "original_post_read": true
+      },
+      "adaptation_note": "直接读取原作者提示词系统并查看 everyday-riso 缩略图。保留三墨叠印、小头圆厚人物和单一巨物笑点，去除固定小标签文字；主体和动作由用户提供。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "three-color-hardcut-portrait",
+      "name": "色块动漫海报",
+      "family": "平面与贴纸",
+      "aliases": [
+        "撞色",
+        "平涂动漫海报",
+        "色块平涂",
+        "复古动漫海报",
+        "三色硬切肖像",
+        "三色硬切",
+        "硬边剪影肖像",
+        "珊瑚青黑肖像",
+        "三色模板肖像"
+      ],
+      "suitable": [
+        "avatar",
+        "half",
+        "full",
+        "scene",
+        "sheet"
+      ],
+      "prompt": "将本次角色绘成轻复古的色块动漫海报插画，保留角色身份、原有比例、肤色、服装与指定表情动作。沿用角色的识别色，以一至两种大面积主色、少量冷暖有差别的辅色和有分量的深色组织画面；明快色与偏柔和的色面相互衬托，亮色集中在视觉重点，不限定三色或固定配色。脸和手保持完整清楚的肤色色面，面部只在刘海遮挡、下颌与颈部留下必要浅影，不把鼻梁和颧骨拆成醒目的装饰性色片。五官有灵动的动漫感，眼睛是细节中心，以少量虹膜色阶和小高光传达神态，眉眼与简洁鼻口配合角色表情；外轮廓主要靠色面相接成立，仅在睫毛、嘴角、局部衣褶与遮挡处使用有轻重的细线。头发、衣物和配饰归纳为宽阔而有手绘起伏的形状，用一至两层顺着结构的阴影交代发束、袖褶与叠压，细节集中在识别部位。色面内部可有低对比的细颗粒和轻微印刷感，眼睛、肤色和边缘仍清楚，保持二维平涂。构图按本次取景与动作安排，适度用斜向轮廓、手势或道具走势带动视线；全身须保留头饰、手脚与关键配件，设定页保持视图清楚。未另指定背景时，以少量大小有差别的几何色面、斜线或弧形呼应人物颜色与动势，组成无文字的平面海报背景；不复用固定图案。明确白底、透明或需要干净设定页时取消背景图形，保留人物的色块画法，纹理仅落在角色内部。明确场景时把所需环境概括为服务人物的平面大形。",
+      "avoid": [
+        "把人物压成固定青红黑三色、改变角色肤色或在脸上任意切出撞色几何片",
+        "所有颜色同等高饱和、荧光配色、密集细碎色片或背景压过人物",
+        "等粗黑线包围全部轮廓、逐根描发、塑料高光与大面积喷枪渐变",
+        "把可爱固定成幼态大眼、眨眼、歪头或同一种笑脸",
+        "复制参考图人物的身份、帽子、服装、配件、姿势或整张构图",
+        "厚重脏污颗粒、密集网点、明显套色错位、海报文字与水印",
+        "白底或透明要求下残留背景几何、纸色、贴纸描边或背景投影"
+      ],
+      "source": {
+        "creator": "用户提供的参考图（原作者未注明）",
+        "url": null,
+        "archive_url": null,
+        "evidence": "reference-image",
+        "license_note": "依据用户提供的画风参考独立观察并以中文原创措辞提炼；原图作者与许可未提供，包内不含参考原图或其像素内容。",
+        "prompt_origin": "reference-adapted",
+        "original_post_read": false,
+        "link_note": "本次依据用户提供的图片直接观察，未提供公开原帖链接；图册第42幅展示该画法的生成示例。"
+      },
+      "adaptation_note": "按用户要求替换原“三色硬切肖像”：撤去固定三色、禁用肤色、全脸硬切与仅限近景的旧约束，改为保留动漫五官和肤色的大色块平涂、选择性细线、结构性阴影与轻印刷质感。旧ID及旧名称别名只用于兼容，均执行本卡的新画法；角色身份、配色、表情、动作和取景由当前任务决定。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "geometric-doodle-cutouts",
+      "name": "几何剪片涂鸦",
+      "family": "拼贴与剪纸",
+      "aliases": [
+        "几何剪片",
+        "剪片涂鸦",
+        "彩色几何人物",
+        "活泼几何拼贴"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "把角色与动作压缩成少量尺寸鲜明的几何剪片，身体、头部、四肢和主道具各有可读的大色块，非对称重心带出轻快动作。用番茄红、钴蓝、洋红、淡紫、薄荷绿和黄色灵活组合，在温暖纸色上留出充足空间。五官很小但有表情，黑色随手线只点出手指、头发、鞋或运动方向，不给所有色块描边。色面保留轻微干刷颗粒，最多一两块内部出现柔软喷色过渡；周围小图形只帮助动作，避免把构图填满。",
+      "avoid": [
+        "每个形状都套黑边",
+        "碎片太多变成杂乱拼图",
+        "全部色块使用光滑渐变"
+      ],
+      "source": {
+        "creator": "Vigo Zhao / @VigoCreativeAI",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/styles/kinetic-geometric-doodle-cutouts/style.json",
+        "archive_url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/styles/kinetic-geometric-doodle-cutouts/style.json",
+        "evidence": "prompt-and-image",
+        "license_note": "原作者style.json提示词采用CC BY 4.0（ https://creativecommons.org/licenses/by/4.0/ ），署名Vigo Zhao / @VigoCreativeAI。本卡为中文改写与角色适配；预览图仅供研究，未打包。",
+        "prompt_origin": "author-shared",
+        "original_post_read": true
+      },
+      "adaptation_note": "直接读取原作者提示词系统并查看鼓手样图。保留少量大剪片、稀疏黑色涂鸦与局部喷色；取消固定图形数量，将可辨动作和非人解剖纳入适配。",
+      "collection_group": "图形、印刷与像素"
+    },
+    {
+      "id": "angular-paper-action",
+      "name": "硬角剪纸动作插画",
+      "family": "拼贴与剪纸",
+      "aliases": [
+        "硬角剪纸",
+        "动作剪纸",
+        "平面电影插画",
+        "斜线剪片人物"
+      ],
+      "suitable": [
+        "half",
+        "full",
+        "scene"
+      ],
+      "prompt": "以硬边、尖角和大片折线色面构成本次角色的动作插画。画面沿一条主要斜线展开，适度低机位加强姿态，人物头部较小，衣摆、袖口与鞋形成清楚有力的剪影，同时保留原有服装结构。以灰白、靛蓝、深红和蛋黄黄建立综合色关系，用两个明暗层次切分身体和衣褶。少量偏离色面边缘的铅笔构造线与细色片带出手作感，地面只留一块方向明确的平面投影。保持二维剪切形状，不套密集黑轮廓，不增加电影标题或宣传标识。",
+      "avoid": [
+        "纸雕模型与真实厚度",
+        "尖角碎片掩盖肢体连接",
+        "强制替换成街头服装或电影海报"
+      ],
+      "source": {
+        "creator": "Vigo Zhao / @VigoCreativeAI",
+        "url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/styles/paper-premiere/style.json",
+        "archive_url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/styles/paper-premiere/style.json",
+        "evidence": "prompt-and-image",
+        "license_note": "原作者style.json提示词采用CC BY 4.0（ https://creativecommons.org/licenses/by/4.0/ ），署名Vigo Zhao / @VigoCreativeAI。本卡为中文改写与角色适配；预览图仅供研究，未打包。",
+        "prompt_origin": "author-shared",
+        "original_post_read": true
+      },
+      "adaptation_note": "直接读取 Paper Premiere 原作者提示词并查看样图。保留角面、低机位、双调硬光和单块投影，去除电影片名、演职员表及发行标识；原例街头服装不作为角色强制换装。",
+      "collection_group": "图形、印刷与像素"
+    }
+  ],
+  "schema_version": 1,
+  "mode_labels": {
+    "avatar": "头像",
+    "half": "半身",
+    "full": "全身",
+    "scene": "场景 / 风景",
+    "sheet": "设定页"
+  },
+  "origin_labels": {
+    "author-shared": "作者公开提示",
+    "community-transcription": "社区署名转录",
+    "reconstructed": "依据成图重构",
+    "unclear": "提示文字来源待核",
+    "user-provided": "用户原始框架",
+    "reference-adapted": "用户参考图提炼"
+  },
+  "evidence_labels": {
+    "prompt-and-image": "收录时页面含提示与示例图，原帖效果未逐条复现",
+    "prompt-only": "收录时仅依据文字提炼",
+    "user-provided": "用户提供的原始框架，全文保留归档",
+    "reference-image": "依据用户参考图提炼，另有图册示例"
+  },
+  "catalog_copy": {
+    "title": "小画家 · 人物画风合集",
+    "headline": "给角色换一种画法。",
+    "intro": "从认真又生涩的鼠绘，到松动的铅笔、厚实的颜料和有力的套色。选一张画法卡，再搭配你的角色、动作与景别。",
+    "index_intro": "按当前描述、参考图、氛围和用途选择一套主画法，再打开对应卡。44套画法同级选用，来源、版本与目录排序不构成优先级。人物优先，风景卡与能够画场景的画法另有标记。",
+    "usage_notes": [
+      "画法、景别与比例分别决定。只输入角色名且没有其他上下文时默认头像；用户要全身、半身或场景时采用相应构图。",
+      "用户要潦草或初心者时保留这种完成度，不追加通用精修要求。多种画风默认逐张绘制，每张只用一套主画法；只有明确要求拼图或对照页时才合成一页。",
+      "背景按任务与选中画法决定：明确白底或透明要求优先；只有工具支持原生 alpha 参数时才启用透明，无此参数时使用均匀纯白 #FFFFFF，实际文生图提示只写纯白底。"
+    ],
+    "reading_notes": [
+      "每张卡包含中文原创改写的画法提示、触发词、适用范围、作者与来源。原帖的固定人物和构图不自动带入当前创作；不打包外部原图或原提示词全文。",
+      "记录类型和证据状态分别列出。“收录时页面含提示与示例图”描述当时读到的资料，未表示当前生图工具已逐条复现。四套文字条目显著标为“收录时仅依据文字提炼”。参考图提炼条目单列观察依据与实测状态，不冒用旧卡的作者或示例图作效果验证。"
+    ],
+    "examples": [
+      "小画家，潦草鼠绘画一个蓝发冰晶小精灵，全身。",
+      "小画家，用初心者鼠绘画一个红发双马尾歌手，认真画但有点生涩。",
+      "小画家，水彩彩铅画一个原创邮差，半身递信，3:4。",
+      "小画家，黑白网点漫画画一个绿发戴帽少女，全身蹲姿，2:3。",
+      "小画家，用粗铅笔给这个原创角色画正侧背三视图。",
+      "小画家，画五张不同画风的复古机械猫，每张一个角色。",
+      "小画家，用色块动漫海报画一个原创巡林员，半身回头，3:4。"
+    ],
+    "subject_placeholder": "例如：绿发戴帽少女",
+    "pose_placeholder": "例如：全身蹲姿，抬头看我",
+    "ratio_placeholder": "例如：2:3",
+    "composer_hint": "“取景 / 版式”只影响组合提示词；上方“适用景别”只筛选画法。未填写的内容保持开放。",
+    "assembly_note": "将当前角色、动作、景别、比例和背景与这段画法组成一份完整提示词。明确任务要求优先；原帖示例中的人物和构图不自动带入。",
+    "footer": "直接调用小画家时，说角色与要求即可。本目录可完全离线搜索和复制；外部来源链接只在主动点击后打开，届时需要联网。"
+  },
+  "composer_backgrounds": [
+    {
+      "value": "",
+      "label": "按画法与任务决定",
+      "instruction": ""
+    },
+    {
+      "value": "alpha",
+      "label": "原生透明（须工具支持）",
+      "instruction": "仅在工具支持原生 alpha 参数时启用透明输出；没有该参数时，将背景改为均匀纯白 #FFFFFF，并在实际文生图提示中只写纯白底。"
+    },
+    {
+      "value": "white",
+      "label": "纯白 #FFFFFF",
+      "instruction": "背景为均匀纯白 #FFFFFF，不含纹理、背景投影或渐变。"
+    },
+    {
+      "value": "paper",
+      "label": "纸上绘画",
+      "instruction": "按本画法保留纸面与纸上笔触。"
+    },
+    {
+      "value": "scene",
+      "label": "完整场景",
+      "instruction": "根据本次人物行动或风景主题组织完整场景。"
+    }
+  ],
+  "reference_style_count": 1,
+  "original_framework_count": 1
+}

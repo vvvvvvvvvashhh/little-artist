@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "retro-character-portrait",
+  "displayName": "小画家",
+  "version": "2.2.0",
+  "description": "小画家提供44套人物绘画方法，按角色、动作与自然语言选择画风，支持头像、半身、全身、场景、设定页和多风格逐张输出。附纯离线风格目录与来源记录，由宿主提供生图和联网能力。",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "画一个绿发戴帽的原创少女头像",
+    "用三种不同画风逐张绘制同一个原创角色",
+    "根据我上传的参考图重新绘制角色头像"
+  ],
+  "author": {
+    "name": "vash"
+  },
+  "keywords": [
+    "illustration",
+    "character",
+    "drawing",
+    "community-prompts"
+  ]
+}

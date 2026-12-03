@@ -1,0 +1,36 @@
+{
+  "interface": {
+    "displayName": "\u5c0f\u753b\u5bb6",
+    "shortDescription": "\u591a\u753b\u98ce\u4eba\u7269\u7ed8\u753b\u4e0e\u793e\u533a\u63d0\u793a\u8bcd\u5408\u96c6",
+    "longDescription": "\u5c0f\u753b\u5bb6\u4eba\u7269\u753b\u98ce\u5408\u96c6\uff0c\u6536\u5f5542\u5957\u793e\u533a\u6765\u6e90\u753b\u6cd5\u30011\u5957\u7528\u6237\u53c2\u8003\u56fe\u63d0\u70bc\u753b\u6cd5\uff0c\u5e76\u4fdd\u7559\u539f\u724821\u8282\u590d\u53e4\u5934\u50cf\u6846\u67b6\uff0c\u517144\u5957\u540c\u7ea7\u753b\u6cd5\u3002\u7edf\u4e00\u5165\u53e3\u6309\u89d2\u8272\u548c\u81ea\u7136\u8bed\u8a00\u9009\u62e9\u753b\u6cd5\uff0c\u652f\u6301\u5934\u50cf\u3001\u534a\u8eab\u3001\u5168\u8eab\u3001\u573a\u666f\u3001\u8bbe\u5b9a\u9875\u53ca\u6307\u5b9a\u6bd4\u4f8b\uff1b\u591a\u98ce\u683c\u9ed8\u8ba4\u9010\u5f20\u8f93\u51fa\uff0c\u652f\u6301\u53c2\u8003\u56fe\u5206\u5de5\u4e0e\u5c40\u90e8\u4fee\u8ba2\u3002\u63d0\u4f9b\u900f\u660e\u80cc\u666f\u80fd\u529b\u5224\u65ad\u3001\u79bb\u7ebf\u89d2\u8272\u6838\u5b9e\u9000\u8def\u548c\u53ef\u79bb\u7ebf\u4f7f\u7528\u7684\u98ce\u683c\u76ee\u5f55\uff0c\u8bb0\u5f55\u6bcf\u5957\u753b\u6cd5\u7684\u4f5c\u8005\u4e0e\u8bc1\u636e\u72b6\u6001\u3002",
+    "developerName": "vash",
+    "category": "Creativity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "\u753b\u4e00\u4e2a\u7eff\u53d1\u6234\u5e3d\u7684\u539f\u521b\u5c11\u5973\u5934\u50cf",
+      "\u7528\u4e09\u79cd\u4e0d\u540c\u753b\u98ce\u9010\u5f20\u7ed8\u5236\u540c\u4e00\u4e2a\u539f\u521b\u89d2\u8272",
+      "\u6839\u636e\u6211\u4e0a\u4f20\u7684\u53c2\u8003\u56fe\u91cd\u65b0\u7ed8\u5236\u89d2\u8272\u5934\u50cf"
+    ],
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  },
+  "name": "retro-character-portrait",
+  "version": "2.2.0",
+  "description": "A character-first community illustration prompt collection with automatic style selection, original retro portraits, rough mouse drawings, sketches, comics, painting, graphic art, full-body poses, scenes, reference sheets and targeted edits.",
+  "author": {
+    "name": "vash"
+  },
+  "keywords": [
+    "character illustration",
+    "community prompts",
+    "mouse drawing",
+    "sketch",
+    "anime",
+    "painting",
+    "\u4eba\u7269\u7ed8\u753b",
+    "\u591a\u753b\u98ce"
+  ],
+  "skills": "./skills"
+}

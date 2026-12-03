@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "retro-character-portrait",
+  "version": "2.2.0",
+  "description": "A character-first community illustration prompt collection with automatic style selection, original retro portraits, rough mouse drawings, sketches, comics, painting, graphic art, full-body poses, scenes, reference sheets and targeted edits.",
+  "author": {
+    "name": "vash"
+  },
+  "keywords": [
+    "character illustration",
+    "community prompts",
+    "mouse drawing",
+    "sketch",
+    "anime",
+    "painting",
+    "人物绘画",
+    "多画风"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "小画家",
+        "shortDescription": "多画风人物绘画与社区提示词合集",
+        "longDescription": "小画家人物画风合集，收录42套社区来源画法、1套用户参考图提炼画法，并保留原版21节复古头像框架，共44套同级画法。统一入口按角色和自然语言选择画法，支持头像、半身、全身、场景、设定页及指定比例；多风格默认逐张输出，支持参考图分工与局部修订。提供透明背景能力判断、离线角色核实退路和可离线使用的风格目录，记录每套画法的作者与证据状态。",
+        "developerName": "vash",
+        "category": "Creativity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "画一个绿发戴帽的原创少女头像",
+          "用三种不同画风逐张绘制同一个原创角色",
+          "根据我上传的参考图重新绘制角色头像"
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
